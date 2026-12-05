@@ -1,6 +1,6 @@
 # This is the header for README.md file.
 ---
-"""
-Learning git is fun.
-"""
+
+## Learning git is fun.
+
 ---
